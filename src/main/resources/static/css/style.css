@@ -1,0 +1,61 @@
+body{
+	font-family: Arial, sans-serif;
+	background-color: rgba(255, 255, 255, 0.986);
+	color: black;
+	padding: 30px;
+}
+
+.box-principal{
+	max-width: 450px;
+	background: peachpuff;
+	margin: 40px auto;
+	padding: 25px;
+	border-radius: 8px;
+}
+
+h1{
+	color: rgba(40, 11, 107, 0.863);
+	font-size: 24px;
+	margin-bottom: 15px;
+}
+
+.lista-links{
+	padding: 0;
+	list-style: none;
+}
+
+.btn-plato{
+	display: block;
+	background: palevioletred ;
+	color: white;
+	text-decoration: none;
+	padding: 10px;
+	margin: 8px 0;
+	border-radius: 4px;
+	text-align: center;
+	font-weight:bold;
+}
+
+.btn-receta:hover {
+	background: #d58512;
+}
+
+.lista-ingredientes{
+	padding-left: 20px;
+}
+
+.lista-ingredientes li{
+	padding: 6px 0;
+}
+	
+.link-volver{
+	display: inline-block;
+	margin-top: 15px;
+	color: #d58512;
+	text-decoration: none;
+}
+
+.link-volver:hover{
+	text-decoration: underline;
+}
+
